@@ -1,0 +1,6 @@
+{
+  "name": "Best Buy Invest",
+  "description": "Retail VIP investment platform with phone account access, daily income plans, and a dedicated GoPay deposit checkout gateway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
